@@ -1,0 +1,1 @@
+int compareAges(CUSTOMER* a, CUSTOMER* b);

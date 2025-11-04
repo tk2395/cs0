@@ -1,0 +1,1 @@
+int findPaymentsSum(CUSTOMER* c, int num_of_pamyments); 
